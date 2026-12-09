@@ -35,6 +35,8 @@ A collection of Medical MCP servers.
 - [chia-health/chia-mcp](https://github.com/chia-health/chia-mcp) - The first MCP server that lets AI agents handle the entire prescription journey for their users. From finding the right medication to completing intake, signing consents, paying via Stripe ACP, and tracking delivery. Every intake is reviewed and approved by a US-licensed provider, medications delivered from FDA-regulated pharmacies. 30 tools, GLP-1 weight loss (semaglutide, tirzepatide) and longevity treatments. HIPAA-compliant, all 50 states. Remote streamable HTTP server at https://mcp.chia.health/.
 - [erinheit451/supplement-advisor-mcp](https://github.com/erinheit451/supplement-advisor-mcp) - An MCP server for evidence-based dietary supplement guidance: cost-per-effective-dose recommendations, form/bioavailability comparisons, medication-nutrient interaction checks, and clinical dosing with PubMed citations.
 
+- [OnlineTherapy.me](https://onlinetherapy.me) - Free remote Streamable HTTP MCP server (`https://onlinetherapy.me/api/mcp`, no API key required, Official MCP Registry `me.onlinetherapy/online-therapy` v1.2.0) with verified prices, insurance plans, prescribing policies, and clinician pay across 68 US online therapy and psychiatry services, plus CY 2026-2027 CMS Medicare (109 localities) and 45-state Medicaid psychotherapy CPT reimbursement rates (`lookup_therapy_cpt_rate`).
+
 ## Acknowledgements
 
 - [@punkpeye](https://github.com/punkpeye) for creating the original [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
