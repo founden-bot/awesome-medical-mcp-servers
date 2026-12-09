@@ -35,6 +35,8 @@ A collection of Medical MCP servers.
 - [chia-health/chia-mcp](https://github.com/chia-health/chia-mcp) - The first MCP server that lets AI agents handle the entire prescription journey for their users. From finding the right medication to completing intake, signing consents, paying via Stripe ACP, and tracking delivery. Every intake is reviewed and approved by a US-licensed provider, medications delivered from FDA-regulated pharmacies. 30 tools, GLP-1 weight loss (semaglutide, tirzepatide) and longevity treatments. HIPAA-compliant, all 50 states. Remote streamable HTTP server at https://mcp.chia.health/.
 - [erinheit451/supplement-advisor-mcp](https://github.com/erinheit451/supplement-advisor-mcp) - An MCP server for evidence-based dietary supplement guidance: cost-per-effective-dose recommendations, form/bioavailability comparisons, medication-nutrient interaction checks, and clinical dosing with PubMed citations.
 
+- [InvisibleBraces Clear Aligner & Invisalign Price Reference](https://invisiblebraces.co/assistants) - Public, zero-auth remote Streamable HTTP MCP server (`https://invisiblebraces.co/api/mcp`) returning cited Invisalign and clear aligner pricing across 50 US states and 27 countries, 87 brand profiles with FDA device records, direct-lab replacement retainers, and US FSA/HSA rules.
+
 ## Acknowledgements
 
 - [@punkpeye](https://github.com/punkpeye) for creating the original [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
