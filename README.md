@@ -19,6 +19,7 @@ A collection of Medical MCP servers.
 ## Servers
 
 - [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) - An MCP server that provides access to PubMed articles through the Entrez API.
+- [founden-bot/trt-clinic-prices](https://github.com/founden-bot/trt-clinic-prices) - Hosted read-only MCP server (`https://trtcompare.co/api/mcp`, no auth required) and CC BY 4.0 open dataset covering dated cash prices, 12-month all-in costs, lab fees, and state availability across 56 US online testosterone replacement therapy (TRT) and enclomiphene clinics.
 - [grll/pubmedmcp](https://github.com/grll/pubmedmcp) - A MCP server that allows to search and fetch articles from PubMed.
 - [rikachu225/mcp-pubmed-server](https://github.com/rikachu225/mcp-pubmed-server) - An MCP server implementation for accessing PubMed data with focus on open access content.
 - [jackkuo666/medrxiv-mcp-server](https://github.com/jackkuo666/medrxiv-mcp-server) - A bridge between AI assistants and medRxiv's preprint repository through the Model Context Protocol (MCP).
