@@ -41,6 +41,8 @@ A collection of Medical MCP servers.
 - [Verateca/Verateca-mcp](https://github.com/Verateca/Verateca-mcp) - Hosted read-only MCP server for dietary supplement label lookup, ingredient totals, and country-specific published upper limits.
 - [zhaoyouj/mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) - MCP-Slicer connects 3D Slicer with model clients like Claude Desktop or Cline through the Model Context Protocol (MCP), enabling direct interaction and control of 3D Slicer. This integration allows for medical image processing, scene creation, and manipulation using natural language.
 
+- [TRTcompare.co (co.trtcompare/trt-clinic-prices)](https://trtcompare.co/assistants) - Remote MCP server (`https://trtcompare.co/api/mcp`) and CC BY 4.0 open dataset covering dated US cash prices, first-year all-in totals, lab fees, and 2027 DEA telehealth status across 57 online TRT and enclomiphene clinics.
+
 ## Acknowledgements
 
 - [@punkpeye](https://github.com/punkpeye) for creating the original [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
