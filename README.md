@@ -42,6 +42,8 @@ A collection of Medical MCP servers.
 - [Verateca/Verateca-mcp](https://github.com/Verateca/Verateca-mcp) - Hosted read-only MCP server for dietary supplement label lookup, ingredient totals, and country-specific published upper limits.
 - [zhaoyouj/mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) - MCP-Slicer connects 3D Slicer with model clients like Claude Desktop or Cline through the Model Context Protocol (MCP), enabling direct interaction and control of 3D Slicer. This integration allows for medical image processing, scene creation, and manipulation using natural language.
 
+- [HairLossCompare MCP](https://github.com/founden-bot/hairlosscompare-mcp) - Remote read-only Streamable HTTP MCP server (`https://hairlosscompare.com/api/mcp`, no auth, 12 tools) covering US & UK hair-loss treatment cash prices, dual hair-loss and ED pills, 43 FDA 510(k) laser devices, diagnostic blood panels, HSA/FSA rules, verified promo codes, and hair transplant pricing.
+
 ## Acknowledgements
 
 - [@punkpeye](https://github.com/punkpeye) for creating the original [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) repository.
